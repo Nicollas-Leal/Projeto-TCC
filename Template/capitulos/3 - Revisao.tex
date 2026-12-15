@@ -2,20 +2,20 @@
 
 \label{sec:revisao}
 
-Este capítulo apresenta o processo de realização da Revisão Sistemática da Literatura (RSL), conduzida com o objetivo de identificar, analisar e sintetizar estudos relacionados ao desenvolvimento e à avaliação de interfaces voltadas a pessoas com baixa alfabetização informática. A revisão contempla estudos relacionados à usabilidade, acessibilidade, Interação Humano-Computador (IHC), métricas de avaliação, métodos de análise e diretrizes de desenvolvimento para diferentes perfis de usuários com pouca experiência ou familiaridade com sistemas computacionais.
+Este capítulo apresenta o processo de realização da Revisão Sistemática da Literatura (RSL), conduzida com o objetivo de identificar, analisar e sintetizar estudos relacionados ao desenvolvimento e à avaliação de interfaces voltadas a pessoas com baixa proficiência digital. A revisão contempla estudos relacionados à usabilidade, acessibilidade, Interação Humano-Computador (IHC), métricas de avaliação, métodos de análise e diretrizes de desenvolvimento para diferentes perfis de usuários com pouca experiência ou familiaridade com sistemas computacionais.
 
 O processo de revisão foi estruturado de forma sistemática, contemplando a definição das bases de dados, a elaboração das estratégias de busca, o estabelecimento dos critérios de inclusão e exclusão, a avaliação da qualidade dos estudos primários, a seleção dos estudos e a análise das contribuições apresentadas pelos trabalhos selecionados.
 
-A partir dos estudos incluídos, busca-se identificar e organizar as principais contribuições da literatura relacionadas às métricas de usabilidade e acessibilidade, aos elementos e diretrizes de interface, aos métodos de avaliação e às características dos usuários e dos contextos de uso considerados no desenvolvimento e na avaliação de interfaces destinadas a pessoas com baixa alfabetização informática.
+A partir dos estudos incluídos, busca-se identificar e organizar as principais contribuições da literatura relacionadas às métricas de usabilidade e acessibilidade, aos elementos e diretrizes de interface, aos métodos de avaliação e às características dos usuários e dos contextos de uso considerados no desenvolvimento e na avaliação de interfaces destinadas a pessoas com baixa proficiência digital.
 
 
 \section{Protocolo da Revisão Sistemática}
 
 A revisão foi conduzida seguindo um protocolo previamente definido, contemplando etapas estruturadas de busca, seleção, avaliação de qualidade e análise dos estudos científicos relacionados ao tema da pesquisa. A definição prévia dessas etapas tem como objetivo organizar o processo de revisão e estabelecer critérios explícitos e reproduzíveis para a identificação dos estudos que compõem o conjunto analisado.
 
-A necessidade de um protocolo explícito é reforçada pela heterogeneidade do corpus analisado. Estudos sobre usuários idosos, como \cite{sharit2008information}, \cite{gatsou2017seniors} e \cite{xie2010usability}, utilizam terminologias e métodos distintos dos estudos sobre usuários novatos, como \cite{nosseir2011novice}, \cite{cowan2011exploring} e \cite{kabassi2004personalised}, e dos estudos sobre baixa alfabetização informática, como \cite{filgueiras2009recoverability} e \cite{barron2013feasibility}. Essa diversidade exige que o protocolo defina de forma explícita os critérios de identificação, seleção e avaliação dos estudos, evitando que a revisão se torne uma narrativa seletiva.
+A necessidade de um protocolo explícito é reforçada pela heterogeneidade do corpus analisado. Estudos sobre usuários idosos, como \cite{sharit2008information}, \cite{gatsou2017seniors} e \cite{xie2010usability}, utilizam terminologias e métodos distintos dos estudos sobre usuários novatos, como \cite{nosseir2011novice}, \cite{cowan2011exploring} e \cite{kabassi2004personalised}, e dos estudos sobre baixa proficiência digital, como \cite{filgueiras2009recoverability} e \cite{barron2013feasibility}. Essa diversidade exige que o protocolo defina de forma explícita os critérios de identificação, seleção e avaliação dos estudos, evitando que a revisão se torne uma narrativa seletiva.
 
-O protocolo foi estruturado com base nas diretrizes para revisões sistemáticas em Engenharia de Software e Sistemas de Informação, que recomendam a definição prévia das questões de pesquisa, da estratégia de busca, dos critérios de inclusão e exclusão, dos critérios de avaliação de qualidade e do processo de extração e síntese dos dados. A adoção dessas diretrizes busca aumentar a transparência e a reprodutibilidade do processo.
+O protocolo foi estruturado com base nas diretrizes propostas por \cite{kitchenham2007guidelines} para a realização de revisões sistemáticas em Engenharia de Software. Essas diretrizes recomendam a definição prévia das questões de pesquisa, da estratégia de busca, dos critérios de inclusão e exclusão, dos procedimentos de avaliação da qualidade e do processo de extração e síntese dos dados. A adoção dessas recomendações busca conferir maior transparência e reprodutibilidade ao processo de revisão, estabelecendo procedimentos explícitos para a identificação, seleção e análise dos estudos científicos.
 
 \subsection{Framework PICOC}
 
@@ -23,7 +23,7 @@ O protocolo foi estruturado com base nas diretrizes para revisões sistemáticas
 
 A estruturação das questões de pesquisa e da estratégia de busca foi realizada com base no framework PICOC (Population, Intervention, Comparison, Outcome, Context). A Tabela~\ref{tab:picoc} apresenta a definição dos elementos do framework PICOC para esta revisão, bem como a string de busca utilizada na base Scopus, adaptada para as bases IEEE Xplore e Engineering Village.
 
-A dimensão Population (P) corresponde ao público-alvo da investigação, caracterizado por pessoas com baixa alfabetização informática. A literatura utiliza diferentes termos para se referir a esse público, incluindo usuários idosos, como em \cite{kurniawan2005research}, \cite{dombrovskaia2021guideline} e \cite{sun2010preliminary}; usuários novatos ou não especialistas, como em \cite{nosseir2011novice}, \cite{cowan2011exploring} e \cite{kabassi2004personalised}; e pessoas com baixa alfabetização ou baixa proficiência digital, como em \cite{filgueiras2009recoverability} e \cite{barron2013feasibility}. A consideração conjunta desses termos busca ampliar a cobertura da busca sem perder o foco no problema investigado.
+A dimensão Population (P) corresponde à população central da investigação, composta por pessoas com baixa proficiência digital, caracterizada por conhecimentos, habilidades ou experiências limitados na utilização de computadores e sistemas digitais. Além dessa população, a estratégia de busca também considerou grupos correlatos encontrados na literatura, como usuários novatos ou não especialistas, conforme discutido por \cite{nosseir2011novice}, \cite{cowan2011exploring} e \cite{kabassi2004personalised}. Também foram considerados estudos envolvendo usuários idosos, como os apresentados por \cite{kurniawan2005research}, \cite{dombrovskaia2021guideline} e \cite{sun2010preliminary}, desde que suas contribuições apresentassem relação com a experiência, as necessidades ou as dificuldades de interação com sistemas digitais. Por fim, foram incluídos estudos que abordam diretamente pessoas com baixa alfabetização ou proficiência digital, como \cite{filgueiras2009recoverability} e \cite{barron2013feasibility}. A consideração desses grupos correlatos teve como finalidade ampliar a cobertura da busca e identificar contribuições pertinentes ao problema investigado, sem pressupor que todos apresentem necessariamente baixa proficiência digital.
 
 A dimensão Intervention (I) corresponde aos sistemas, aplicações, websites e demais artefatos computacionais investigados nos estudos, incluindo websites governamentais, como em \cite{health_problem_solving}; portais de saúde, como em \cite{barron2013feasibility}; serviços bancários on-line, como em \cite{gatsou2017seniors}; websites baseados em mapas, como em \cite{xie2010usability}; sistemas de busca, como em \cite{shafiq2018assessment}; ferramentas de acessibilidade, como em \cite{kusumaningayu2017web} e \cite{gonzalez2025augmenting}; e formulários Web, como em \cite{halbach2009framework}.
 
@@ -37,6 +37,7 @@ A dimensão Context (C) corresponde ao contexto Web, uma vez que o trabalho inve
 
 \subsection{Processo de Condução}
 
+A string apresentada na Tabela~\ref{tab:picoc} corresponde à consulta principal utilizada para recuperar os documentos nas bases selecionadas. Como a aplicação isolada dessa consulta retornava uma quantidade elevada de documentos, incluindo resultados que não apresentavam relação direta com o tema investigado, foram utilizados filtros temáticos complementares, disponibilizados pelas próprias plataformas. Esses filtros consideraram os termos relacionados às dimensões do PICOC, bem como expressões associadas à usabilidade, à acessibilidade, às diretrizes de desenvolvimento de interfaces e às competências digitais. A aplicação desses filtros teve como finalidade restringir os resultados às publicações mais relacionadas ao objetivo da pesquisa.
 \label{sec:conducao}
 
 O processo de condução da revisão foi organizado em cinco etapas principais: (i) definição das questões de pesquisa e do framework PICOC; (ii) definição das bases de dados e elaboração das estratégias de busca; (iii) estabelecimento dos critérios de inclusão e exclusão; (iv) seleção dos estudos e avaliação da qualidade; e (v) extração e síntese das informações.
@@ -45,9 +46,13 @@ As questões de pesquisa que orientam a revisão são aquelas definidas no Capí
 
 \section{Bases de Dados}
 
-A revisão foi realizada utilizando as bases de dados Scopus, IEEE Xplore e Engineering Village. A seleção dessas bases permitiu realizar buscas em diferentes fontes de literatura científica relacionadas às áreas de computação, sistemas de informação, engenharia e Interação Humano-Computador. A complementaridade entre as bases buscou reduzir o risco de omissão de estudos relevantes, uma vez que cada base possui cobertura distinta em termos de periódicos, conferências e áreas temáticas.
+A revisão foi realizada utilizando as bases de dados Scopus, IEEE Xplore Digital Library e Engineering Village, por meio da coleção Compendex. A seleção dessas fontes ocorreu durante o planejamento da pesquisa, considerando as recomendações recebidas para a condução da revisão e a abrangência das plataformas em publicações relacionadas às áreas de computação, sistemas de informação, engenharia e Interação Humano-Computador.
+
+A Scopus foi a primeira base selecionada, sendo posteriormente complementada pela IEEE Xplore e pela Engineering Village. A escolha dessas duas últimas fontes também considerou a adequação de suas ferramentas de busca à estratégia definida e a quantidade de documentos recuperados durante as consultas.
 
 Essa diversidade de fontes é relevante porque o corpus analisado inclui estudos publicados em periódicos como IEEE Access (\cite{ko2019old}, \cite{ramineni2024enhancing}), ACM Transactions on Computer-Human Interaction (\cite{sharit2008information}, \cite{becker2004study}), Universal Access in the Information Society (\cite{weighted_heuristic}, \cite{delara2016study}), Interacting with Computers (\cite{kabassi2004personalised}, \cite{cowan2011exploring}) e anais de conferências como CHI (\cite{mowar2025codea11y}), ASSETS (\cite{kurniawan2005research}, \cite{crabb2014age}), HICSS (\cite{xie2010usability}) e CBMI (\cite{ueki2025ucker}). A escolha das bases buscou contemplar essa diversidade.
+
+A ACM Digital Library não foi consultada diretamente, pois não integrou as fontes inicialmente consideradas no planejamento da pesquisa. Reconhece-se que essa decisão representa uma limitação da revisão, uma vez que a biblioteca reúne publicações relevantes para a área de Interação Humano-Computador. Assim, não se pode assegurar que todos os estudos potencialmente pertinentes disponíveis nessa fonte tenham sido recuperados pelas demais bases consultadas.
 
 A Tabela~\ref{tab:bases} apresenta as bases de dados consideradas para a revisão.
 
@@ -62,7 +67,7 @@ A estratégia de busca foi definida a partir do tema, do objetivo geral da pesqu
 
 \item sistemas e aplicações computacionais;
 
-\item usuários com baixa alfabetização informática ou pouca experiência com tecnologias computacionais;
+\item usuários com baixa proficiência digital ou pouca experiência com tecnologias computacionais;
 
 \item aspectos relacionados à usabilidade, acessibilidade e Interação Humano-Computador;
 
@@ -74,14 +79,19 @@ Os termos relacionados a cada dimensão foram definidos a partir de diferentes f
 
 A estratégia de busca foi elaborada de forma abrangente, uma vez que diferentes estudos podem abordar o problema investigado utilizando terminologias distintas para caracterizar os usuários, as tecnologias e os aspectos relacionados à avaliação das interfaces. A escolha dos termos relacionados a usuários idosos, por exemplo, considerou que a literatura utiliza variações como elderly, older adults e seniors. \cite{kurniawan2005research} e \cite{dombrovskaia2021guideline} utilizam predominantemente older adults e seniors, enquanto \cite{sun2010preliminary} e \cite{ahmad2013teaching} utilizam old people e older people. A inclusão de múltiplos termos buscou capturar essa variação.
 
-A escolha dos termos relacionados a usuários novatos considerou que a literatura utiliza variações como novice, beginner e non-expert. \cite{nosseir2011novice} utilizam novice user, \cite{cowan2011exploring} discutem usuários novatos em sistemas Wiki, e \cite{kabassi2004personalised} tratam de adultos novatos em ambientes de treinamento. Da mesma forma, a escolha dos termos relacionados a usuários com baixa alfabetização considerou que a literatura utiliza variações como low computer literacy, low digital literacy e inexpert. \cite{filgueiras2009recoverability} utilizam iliterate e functionally literate, \cite{barron2013feasibility} discutem letramento em saúde, e \cite{ahmad2013teaching} tratam de usuários com pouca familiaridade com tecnologia.
+A escolha dos termos relacionados a usuários novatos considerou que a literatura utiliza variações como novice, beginner e non-expert. \cite{nosseir2011novice} utilizam novice user, \cite{cowan2011exploring} discutem usuários novatos em sistemas Wiki, e \cite{kabassi2004personalised} tratam de adultos novatos em ambientes de treinamento. Da mesma forma, a escolha dos termos relacionados a usuários com baixa alfabetização considerou que a literatura utiliza variações como low computer literacy, low digital literacy e inexpert. \cite{filgueiras2009recoverability} utilizam illiterate e functionally literate, \cite{barron2013feasibility} discutem letramento em saúde, e \cite{ahmad2013teaching} tratam de usuários com pouca familiaridade com tecnologia.
 
 A escolha dos termos relacionados a usabilidade e acessibilidade considerou que a literatura utiliza diferentes expressões para se referir a esses conceitos. \cite{weighted_heuristic} e \cite{allah2021empathy} utilizam usability metrics e SUS, \cite{wickramathilaka2023addressing} e \cite{gonzalez2025augmenting} discutem WCAG e acessibilidade, e \cite{gatsou2017seniors} discute experiência do usuário com base na ISO 9241-210.
 
-A estratégia de busca foi utilizada nas três bases de dados selecionadas, com adaptações necessárias à sintaxe e aos mecanismos de pesquisa específicos de cada base. Na Scopus, a busca foi realizada por meio dos campos de título, resumo e palavras-chave, utilizando os operadores booleanos definidos na estratégia. Para as bases IEEE Xplore e Engineering Village, a estrutura conceitual da busca foi mantida, com os ajustes necessários à forma de consulta disponibilizada por cada plataforma.
+A estratégia de busca foi aplicada individualmente nas três bases de dados selecionadas. Na Scopus, acessada por meio do Portal de Periódicos CAPES, a consulta foi realizada entre março e maio de 2026, utilizando o operador \texttt{TITLE-ABS-KEY} para restringir a busca aos campos de título, resumo e palavras-chave. Na IEEE Xplore, as consultas ocorreram entre junho e agosto de 2026, enquanto na Engineering Village, especificamente na coleção Compendex, foram realizadas entre setembro e outubro de 2026.
+
+A estrutura conceitual da consulta foi mantida nas três bases, preservando os termos e os operadores booleanos definidos na estratégia. As adaptações foram realizadas de acordo com a sintaxe de pesquisa de cada plataforma, incluindo a utilização do operador \texttt{TITLE-ABS-KEY} exclusivamente na Scopus. Além das consultas principais, foram aplicados filtros temáticos disponibilizados pelas plataformas, conforme descrito na seção de processo de seleção dos estudos.
 
 A string de busca utilizada na base Scopus, adaptada de acordo com as características das bases IEEE Xplore e Engineering Village, é apresentada na Tabela~\ref{tab:picoc}, juntamente com os elementos do framework PICOC que orientaram a sua construção.
 
+As consultas foram realizadas por meio do Portal de Periódicos CAPES, em períodos distintos para cada base de dados, conforme apresentado na Tabela~\ref{tab:periodos_bases}.
+
+\input{tabelas/tabela1plus.tex}
 
 \section{Critérios de Inclusão e Exclusão}
 
@@ -97,22 +107,23 @@ Neste ponto será apresentada a Tabela~\ref{tab:criterios}, contendo os critéri
 
 \input{tabelas/tabela3.tex}
 
+Embora a revisão tenha priorizado a análise de estudos primários, não foram excluídos automaticamente todos os estudos secundários. Revisões da literatura e outros trabalhos de síntese puderam ser considerados quando apresentavam contribuições diretamente relacionadas às questões de pesquisa e atendiam aos critérios de inclusão estabelecidos. Na análise dos resultados, entretanto, foi necessário distinguir as evidências provenientes de pesquisas originais daquelas sintetizadas em estudos secundários, evitando interpretar a mesma evidência como resultados independentes.
 
 \section{Processo de Seleção dos Estudos}
 
-A aplicação das estratégias de busca nas bases Scopus, IEEE Xplore e Engineering Village retornou inicialmente 601, 254 e 448 documentos, respectivamente.
+A aplicação das estratégias de busca nas bases Scopus, IEEE Xplore e Engineering Village retornou inicialmente 601, 254 e 448 documentos, respectivamente, totalizando 1.303 registros.
 
-Após a aplicação dos filtros disponíveis nas respectivas bases, foram considerados apenas artigos científicos, reduzindo o conjunto da Scopus para 180 estudos, o da IEEE Xplore para 231 estudos e o da Engineering Village para 278 estudos. Em seguida, foram aplicados os filtros temáticos definidos para a pesquisa, resultando em 71 artigos potencialmente relevantes na Scopus, 71 na IEEE Xplore e 145 na Engineering Village.
+Após a aplicação dos filtros disponíveis nas respectivas plataformas, foram considerados apenas os tipos de documentos definidos para a pesquisa, reduzindo o conjunto da Scopus para 180 registros, o da IEEE Xplore para 231 e o da Engineering Village para 278. Em seguida, foram aplicados os filtros temáticos complementares, relacionados aos termos da estratégia de busca e aos conceitos de usabilidade, acessibilidade, diretrizes de desenvolvimento de interfaces e competências digitais. Essa etapa resultou em 71 documentos na Scopus, 71 na IEEE Xplore e 145 na Engineering Village.
 
-Na etapa seguinte, foi realizada a leitura dos títulos e resumos dos estudos identificados. Essa etapa resultou em 28 artigos selecionados na Scopus, 46 na IEEE Xplore e 62 na Engineering Village, após a eliminação dos trabalhos que não apresentavam relação suficiente com o escopo da pesquisa.
+Na etapa seguinte, foi realizada a leitura dos títulos e resumos dos documentos recuperados, durante a qual também foram identificadas e desconsideradas possíveis duplicidades entre as bases. Foram selecionados 28 artigos provenientes da Scopus, 46 da IEEE Xplore e 62 da Engineering Village. A seleção considerou a relação dos trabalhos com o objetivo da pesquisa e os critérios de inclusão e exclusão estabelecidos.
 
-Por fim, foi realizada a leitura completa dos estudos remanescentes, considerando os critérios de inclusão e exclusão previamente estabelecidos. Ao final desse processo, foram incluídos 21 artigos provenientes da Scopus, 31 artigos provenientes da IEEE Xplore e 27 artigos provenientes da Engineering Village para compor o conjunto de estudos analisados na revisão.
+Por fim, foi realizada a leitura completa dos estudos selecionados, considerando sua pertinência em relação às questões de pesquisa e aos critérios de elegibilidade. Ao término desse processo, foram incluídos 21 artigos provenientes da Scopus, 31 da IEEE Xplore e 27 da Engineering Village, totalizando 79 estudos que compuseram o conjunto analisado na revisão.
 
-A Tabela~\ref{tab:processoSelecao} apresenta um resumo quantitativo das etapas percorridas durante o processo de seleção dos estudos nas três bases de dados utilizadas na pesquisa.
+A Tabela~\ref{tab:processoSelecao} apresenta a síntese quantitativa das etapas de recuperação e seleção dos estudos nas três bases de dados utilizadas na pesquisa.
 
 \input{tabelas/tabela4.tex}
 
-O processo de seleção dos estudos foi realizado em etapas sucessivas, desde a recuperação inicial dos documentos até a definição do conjunto final de trabalhos incluídos na revisão. A Figura~\ref{imagens:fluxograma_revisao_sistematica} apresenta o fluxo desse processo.
+O processo de seleção foi conduzido em etapas sucessivas, desde a recuperação inicial dos documentos até a definição do conjunto final de estudos incluídos. A Figura~\ref{imagens:fluxograma_revisao_sistematica} apresenta o fluxo desse processo.
 
 \begin{figure}[H]
 
@@ -132,11 +143,11 @@ O processo de seleção dos estudos foi realizado em etapas sucessivas, desde a 
 \end{figure}
 
 
-\section{Avaliação de Qualidade e Risco de Viés dos Estudos Primários}
+\section{Avaliação da Qualidade Metodológica dos Estudos}
 
 \label{sec:qualidade}
 
-A avaliação da qualidade dos estudos primários é uma etapa recomendada em revisões sistemáticas rigorosas, uma vez que permite analisar a consistência metodológica dos trabalhos incluídos e fornecer subsídios para a interpretação dos resultados. A ausência dessa avaliação pode comprometer a confiabilidade das sínteses, especialmente quando os estudos apresentam delineamentos heterogêneos e diferentes níveis de detalhamento metodológico.
+A avaliação da qualidade metodológica dos estudos foi realizada por meio de um instrumento composto por seis critérios, elaborado a partir das recomendações de \cite{kitchenham2007guidelines} para avaliação de qualidade em revisões sistemáticas na área de Engenharia de Software. Os critérios foram adaptados ao contexto desta pesquisa, considerando as características dos estudos relacionados à usabilidade, à acessibilidade e à Interação Humano-Computador. O instrumento contempla aspectos referentes à clareza dos objetivos, à descrição do contexto e dos participantes, à apresentação dos métodos, à consistência dos resultados, à discussão das limitações e à contribuição para o tema investigado.
 
 A necessidade dessa avaliação é evidenciada pela própria literatura analisada. \cite{wickramathilaka2023addressing} observam que a maioria das abordagens de adaptação de interfaces cobre apenas parcialmente os critérios da WCAG, e \cite{dombrovskaia2021guideline} relatam limitações metodológicas em seu próprio estudo, como a avaliação por um único especialista e a amostra reduzida de respondentes. \cite{dombrovskaia2021guideline}, \cite{gatsou2017seniors} e \cite{xie2010usability} discutem explicitamente as limitações de amostra reduzida em seus estudos. \cite{barron2013feasibility} discutem limitações relacionadas ao tamanho da amostra e ao perfil dos participantes. Essas limitações, identificadas pelos próprios autores, justificam a adoção de um instrumento que permita distinguir contribuições metodologicamente mais consistentes daquelas que dependem de evidências mais frágeis.
 
@@ -156,17 +167,23 @@ Os critérios adotados foram:
 
     \item Q5: as limitações do estudo são discutidas de forma explícita?
 
-    \item Q6: o estudo apresenta contribuição relevante para a compreensão da usabilidade, acessibilidade ou Interação Humano-Computador em interfaces destinadas a pessoas com baixa alfabetização informática?
+    \item Q6: o estudo apresenta contribuição relevante para a compreensão da usabilidade, acessibilidade ou Interação Humano-Computador em interfaces destinadas a pessoas com baixa proficiência digital?
 
 \end{itemize}
 
-Cada critério foi pontuado em uma escala de três níveis: Sim (1,0), Parcial (0,5) e Não (0,0). A pontuação total de cada estudo variou de 0,0 a 6,0, correspondendo à soma dos escores dos seis critérios. Para fins de análise, os estudos foram classificados em três faixas de qualidade: alta (pontuação maior ou igual a 4,0), média (pontuação entre 2,5 e 3,9) e baixa (pontuação inferior a 2,5).
+Cada critério foi pontuado em uma escala de três níveis: Sim (1,0), Parcial (0,5) e Não (0,0). Foi adotada a mesma pontuação máxima para todos os critérios, uma vez que os aspectos avaliados foram considerados dimensões complementares da qualidade metodológica, sem estabelecer uma hierarquia de importância entre eles. A pontuação parcial foi utilizada quando o estudo apresentava evidências relacionadas ao critério, mas de maneira incompleta ou insuficientemente detalhada.
+
+A pontuação total de cada estudo variou de 0,0 a 6,0, correspondendo à soma dos escores dos seis critérios. Para fins de análise, foram estabelecidas três faixas de qualidade: alta, para pontuações iguais ou superiores a 4,0; média, para pontuações iguais ou superiores a 2,5 e inferiores a 4,0; e baixa, para pontuações inferiores a 2,5. Essa classificação foi adotada como parâmetro operacional para organizar e interpretar os resultados da avaliação, não representando uma escala universal de qualidade.
 
 A avaliação da qualidade foi realizada individualmente pelo autor deste trabalho, por meio da leitura completa dos estudos incluídos e da aplicação dos seis critérios estabelecidos. Para cada estudo, os critérios foram analisados e pontuados de acordo com a escala definida, buscando aplicar os mesmos parâmetros a todo o conjunto de trabalhos. As pontuações atribuídas foram registradas individualmente, permitindo consultar a avaliação de cada estudo e sua contribuição para o resultado geral. Por se tratar de uma pesquisa desenvolvida individualmente, não foi realizada uma avaliação independente por um segundo pesquisador. Consequentemente, não foi calculado o coeficiente kappa de Cohen, uma vez que esse indicador pressupõe a comparação entre avaliações realizadas por diferentes avaliadores. Essa condição representa uma limitação metodológica da pesquisa, pois não permite mensurar a concordância entre avaliadores. Ainda assim, a definição prévia dos critérios, a utilização de uma escala uniforme e o registro das pontuações individuais buscam proporcionar transparência e rastreabilidade ao processo de avaliação.
 
-Os resultados da avaliação de qualidade foram utilizados de duas formas. Primeiro, para caracterizar o conjunto de estudos incluídos e identificar limitações metodológicas recorrentes. Segundo, para orientar a interpretação dos resultados, considerando as diferenças de qualidade entre os trabalhos. Os estudos classificados como de qualidade média foram mantidos na análise, mas suas contribuições foram interpretadas com maior cautela, especialmente quando contrastavam com evidências apresentadas por estudos classificados como de alta qualidade.
+Os resultados da avaliação de qualidade foram utilizados para caracterizar o conjunto de estudos incluídos, identificar limitações metodológicas e orientar a interpretação das evidências. Os estudos classificados como de qualidade média foram mantidos na análise, uma vez que ainda apresentavam contribuições pertinentes às questões de pesquisa, embora com limitações em determinados aspectos metodológicos. Dessa forma, suas contribuições foram consideradas com maior cautela, especialmente quando relacionadas a resultados também apresentados por estudos classificados como de alta qualidade.
 
-A Tabela~\ref{tab:qualidade} apresenta o resumo da avaliação de qualidade dos estudos incluídos. A avaliação completa, com a pontuação de cada estudo em cada critério, é apresentada no Apêndice~\ref{apendice:qualidade}.
+A influência da avaliação de qualidade sobre a síntese foi examinada por meio de uma análise de sensibilidade, considerando a distribuição dos estudos que respondiam diretamente a cada questão de pesquisa. Ao desconsiderar os estudos classificados como de qualidade média, a quantidade de respostas diretas seria reduzida de 43 para 42 na RQ1, de 63 para 58 na RQ2, de 67 para 66 na RQ3 e de 57 para 55 na RQ4. A maior variação ocorreu na RQ2, com redução de aproximadamente 7,9\%, enquanto nas demais questões as reduções foram inferiores a 4\%.
+
+Essa comparação demonstra que as evidências classificadas como de alta qualidade representam a maior parte das contribuições diretas identificadas para todas as questões de pesquisa. Entretanto, a presença de estudos de qualidade média, especialmente na RQ2, indica que parte das contribuições também depende de trabalhos que apresentam limitações metodológicas. Por esse motivo, esses estudos foram mantidos na síntese, mas suas evidências foram interpretadas considerando as ressalvas identificadas durante a avaliação.
+
+A Tabela~\ref{tab:qualidade} apresenta o resumo da avaliação de qualidade dos estudos incluídos. A avaliação completa, com a pontuação de cada estudo em cada critério, é apresentada na tabela~\ref{apendice:qualidade} do apêndice.
 
 \input{tabelas/tabela5.tex}
 
@@ -186,7 +203,7 @@ O segundo grupo reúne estudos sobre avaliação de usabilidade com usuários id
 
 O terceiro grupo reúne estudos sobre usuários novatos e treinamento. \cite{nosseir2011novice} investigaram a percepção de usuários novatos e experientes sobre serviços eletrônicos no setor público egípcio. \cite{cowan2011exploring} investigaram a experiência de usuários novatos em sistemas Wiki, analisando a relação entre treinamento, usabilidade e ansiedade. \cite{kabassi2004personalised} desenvolveram um ambiente de aprendizagem adaptativo para adultos novatos no uso de computadores.
 
-O quarto grupo reúne estudos sobre baixa alfabetização informática e inclusão digital. \cite{filgueiras2009recoverability} propuseram o método Recoverability Walkthrough para avaliação de interfaces de inclusão digital, considerando usuários iletrados e funcionalmente iletrados. \cite{barron2013feasibility} avaliaram a viabilidade de portais de saúde personalizados para idosos e cuidadores, identificando barreiras relacionadas à navegação, à linguagem e ao letramento.
+O quarto grupo reúne estudos sobre baixa proficiência digital e inclusão digital. \cite{filgueiras2009recoverability} propuseram o método Recoverability Walkthrough para avaliação de interfaces de inclusão digital, considerando usuários iletrados e funcionalmente iletrados. \cite{barron2013feasibility} avaliaram a viabilidade de portais de saúde personalizados para idosos e cuidadores, identificando barreiras relacionadas à navegação, à linguagem e ao letramento.
 
 O quinto grupo reúne estudos sobre diretrizes de acessibilidade e design inclusivo. \cite{kurniawan2005research} derivaram diretrizes de design Web para idosos a partir de revisão da literatura e estudos empíricos. \cite{sun2010preliminary} propuseram trinta recomendações de acessibilidade para websites de aprendizagem destinados a idosos, organizadas em categorias como perceptível, operável, compreensível e robusto. \cite{dombrovskaia2021guideline} compilaram 56 recomendações de design inclusivo e avaliaram 26 websites chilenos. \cite{wickramathilaka2023addressing} analisaram lacunas na cobertura da WCAG por abordagens de adaptação de interfaces baseadas em engenharia dirigida por modelos. \cite{chiriboga2025accessible} discutiram desafios e soluções de design Web acessível para adultos mais velhos.
 
@@ -196,7 +213,7 @@ O sétimo grupo reúne estudos sobre design centrado no usuário, co-design e pr
 
 O oitavo grupo reúne estudos sobre erros, dificuldades e adaptação de interfaces. \cite{taylor2009using} compararam duas abordagens para a construção de perfis de usuários idosos: observação e detecção de erros. \cite{mastarone2007access} analisaram a usabilidade de um sistema de autoatendimento jurídico e propuseram a modelagem de sistemas processuais a partir de referências familiares. \cite{social_media_elderly} investigaram necessidades de usuários idosos em plataformas de mídia social. \cite{sadeghi2020hci} propuseram uma abordagem baseada em aprendizado de máquina para medir a complexidade visual de páginas Web. \cite{ko2019old} investigaram preferências de espaço em branco de usuários jovens e idosos em páginas de notícias on-line.
 
-A Tabela~\ref{tab:selected_papers} apresenta os estudos selecionados para compor a revisão, organizados por categoria.
+A Tabela~\ref{tab:selected_papers} apresenta os estudos selecionados para compor a revisão, organizados por base.
 
 \input{tabelas/tabela6.tex}
 

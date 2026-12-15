@@ -598,6 +598,10 @@ INPUT tabelas\tabela1.tex
 INPUT .\tabelas\tabela2.tex
 INPUT .\tabelas\tabela2.tex
 INPUT tabelas\tabela2.tex
+INPUT D:\MiKTeX D\fonts\tfm\jknappen\ec\ectt1200.tfm
+INPUT .\tabelas\tabela1plus.tex
+INPUT .\tabelas\tabela1plus.tex
+INPUT tabelas\tabela1plus.tex
 INPUT .\tabelas\tabela3.tex
 INPUT .\tabelas\tabela3.tex
 INPUT tabelas\tabela3.tex
@@ -679,6 +683,8 @@ INPUT D:\MiKTeX D\fonts\tfm\adobe\times\ptmr8r.tfm
 INPUT main.aux
 INPUT .\main.out
 INPUT .\main.out
+INPUT C:\Users\Nico\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1200.pk
+INPUT C:\Users\Nico\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1200.pk
 INPUT D:\MiKTeX D\fonts\type1\public\amsfonts\cm\cmmi10.pfb
 INPUT D:\MiKTeX D\fonts\type1\public\amsfonts\cm\cmmi10.pfb
 INPUT D:\MiKTeX D\fonts\type1\public\amsfonts\cm\cmsy10.pfb

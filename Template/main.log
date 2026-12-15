@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.11.2)  24 NOV 2026 11:33
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.11.2)  15 DEC 2026 00:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1638,7 +1638,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [5]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 49.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 51.
  (D:\MiKTeX D\tex/latex/psnfss\ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
@@ -1678,6 +1678,15 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [9]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[10]
 Cap\'{\i }tulo 2.
 
 
@@ -1688,18 +1697,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[10
+[11
 
 ]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[11]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1817,11 +1817,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [24]
-Overfull \hbox (11.37059pt too wide) in paragraph at lines 223--224
-\T1/ptm/m/n/12 apon-tada na li-te-ra-tura como uma es-tra-té-gia para me-lho-rar a aces-si-bi-li-dade de in-ter-fa-ces. []González-
- []
-
-
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1840,6 +1835,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [26]
+Overfull \hbox (11.37059pt too wide) in paragraph at lines 225--226
+\T1/ptm/m/n/12 apon-tada na li-te-ra-tura como uma es-tra-té-gia para me-lho-rar a aces-si-bi-li-dade de in-ter-fa-ces. []González-
+ []
+
+
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1875,7 +1875,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[30]) (capitulos/3 - Revisao.tex
+[30]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1885,6 +1885,24 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [31]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[32]) (capitulos/3 - Revisao.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[33]
 Cap\'{\i }tulo 3.
 
 
@@ -1895,7 +1913,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[32
+[34
 
 ]
 
@@ -1906,7 +1924,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[33] (tabelas/tabela1.tex)
+[35] (tabelas/tabela1.tex)
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1915,7 +1933,16 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[34] (tabelas/tabela2.tex
+[36]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[37] (tabelas/tabela2.tex
 Overfull \hbox (9.76567pt too wide) in paragraph at lines 5--5
 []|\T1/ptm/b/n/12 Identificador| 
  []
@@ -1934,60 +1961,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[35]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[36]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[37] (tabelas/tabela3.tex
-Underfull \hbox (badness 1675) in paragraph at lines 17--17
-\T1/ptm/m/n/12 cos ou con-fe-rên-cias re-vi-sa-dos
- []
-
-
-Underfull \hbox (badness 1122) in paragraph at lines 23--23
-[]|\T1/ptm/m/n/12 Pesquisas en-vol-vendo sis-te-mas
- []
-
-
-Underfull \hbox (badness 1137) in paragraph at lines 26--26
-[]|\T1/ptm/m/n/12 Usuários ido-sos, ini-ci-an-tes ou
- []
-
-
-Underfull \hbox (badness 2205) in paragraph at lines 26--27
-[]|\T1/ptm/m/n/12 Revisões se-cun-dá-rias não ali-
- []
-
-)
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[38] (tabelas/tabela4.tex)
-<imagens/fluxograma_revisao_sistematica.png, id=1074, 1453.43pt x 1090.0725pt>
-File: imagens/fluxograma_revisao_sistematica.png Graphic file (type png)
-<use imagens/fluxograma_revisao_sistematica.png>
-Package pdftex.def Info: imagens/fluxograma_revisao_sistematica.png  used on input line 121.
-(pdftex.def)             Requested size: 455.24411pt x 341.42857pt.
-
+[38]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2005,7 +1979,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[40 <./imagens/fluxograma_revisao_sistematica.png (PNG copy)>]
+[40] (tabelas/tabela1plus.tex)
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2014,7 +1988,32 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[41] (tabelas/tabela5.tex)
+[41] (tabelas/tabela3.tex
+Underfull \hbox (badness 1675) in paragraph at lines 17--17
+\T1/ptm/m/n/12 cos ou con-fe-rên-cias re-vi-sa-dos
+ []
+
+
+Underfull \hbox (badness 1122) in paragraph at lines 23--23
+[]|\T1/ptm/m/n/12 Pesquisas en-vol-vendo sis-te-mas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+[]|\T1/ptm/m/n/12 Estudos en-vol-vendo usu-á-rios
+ []
+
+
+Underfull \hbox (badness 6001) in paragraph at lines 26--26
+\T1/ptm/m/n/12 que apre-sen-tem con-tri-bu-i-ções
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--26
+\T1/ptm/m/n/12 re-la-ci-o-na-das à ex-pe-ri-ên-cia,
+ []
+
+)
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2023,7 +2022,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[42]
+[42] (tabelas/tabela4.tex)
+<imagens/fluxograma_revisao_sistematica.png, id=1112, 1452.42625pt x 1091.07625pt>
+File: imagens/fluxograma_revisao_sistematica.png Graphic file (type png)
+<use imagens/fluxograma_revisao_sistematica.png>
+Package pdftex.def Info: imagens/fluxograma_revisao_sistematica.png  used on input line 132.
+(pdftex.def)             Requested size: 455.24411pt x 341.97604pt.
+
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2041,7 +2046,52 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[44] (tabelas/tabela6.tex
+[44 <./imagens/fluxograma_revisao_sistematica.png (PNG copy)>]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[45]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[46] (tabelas/tabela5.tex)
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[47]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[48]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[49] (tabelas/tabela6.tex
 Underfull \hbox (badness 10000) in paragraph at lines 21--21
 []|[]\T1/ptm/m/n/12 Morash et al.[]
  []
@@ -2373,48 +2423,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[45]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[46]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[47]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[48]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[49]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[50])
-
+[50]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2424,15 +2433,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [51]
 
-
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[52]) (capitulos/4 - Proposta.tex
-
+[52]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2441,6 +2448,49 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [53]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[54]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[55])
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[56]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[57]) (capitulos/4 - Proposta.tex
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[58]
 Cap\'{\i }tulo 4.
 
 
@@ -2451,7 +2501,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[54
+[59
 
 ]
 
@@ -2462,7 +2512,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[55]
+[60]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2471,12 +2521,21 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[56]
-Overfull \hbox (0.592pt too wide) in paragraph at lines 42--43
+[61]
+Overfull \hbox (0.592pt too wide) in paragraph at lines 46--47
 []\T1/ptm/m/n/12 As me-di-das de aces-si-bi-li-dade, por sua vez, apa-re-cem de forma me-nos sis-te-má-tica. []González-
  []
 
-(tabelas/tabela7.tex
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[62] (tabelas/tabela7.tex
 Overfull \hbox (9.14717pt too wide) in alignment at lines 1--4
  [] [] [] 
  []
@@ -2622,6 +2681,21 @@ Overfull \hbox (9.14717pt too wide) in alignment at lines 10--28
  []
 
 
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[63]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[64])
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2630,23 +2704,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[57]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[58]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[59])
+[65]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2655,16 +2713,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[60]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[61] (tabelas/tabela8.tex
+[66] (tabelas/tabela8.tex
 Overfull \hbox (9.14717pt too wide) in alignment at lines 1--4
  [] [] [] 
  []
@@ -2771,7 +2820,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[62]
+[67]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2779,11 +2828,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[63])
-<imagens/Figura_RQ2.png, id=1950, 1160.83687pt x 359.84438pt>
+[68])
+<imagens/Figura_RQ2.png, id=2010, 1160.83687pt x 359.84438pt>
 File: imagens/Figura_RQ2.png Graphic file (type png)
 <use imagens/Figura_RQ2.png>
-Package pdftex.def Info: imagens/Figura_RQ2.png  used on input line 81.
+Package pdftex.def Info: imagens/Figura_RQ2.png  used on input line 85.
 (pdftex.def)             Requested size: 455.24411pt x 141.11842pt.
 
 
@@ -2794,7 +2843,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[64 <./imagens/Figura_RQ2.png>]
+[69 <./imagens/Figura_RQ2.png>]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2803,7 +2852,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[65] (tabelas/tabela9.tex
+[70] (tabelas/tabela9.tex
 Overfull \hbox (9.14717pt too wide) in alignment at lines 1--4
  [] [] [] 
  []
@@ -2917,7 +2966,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[66]
+[71]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2925,11 +2974,11 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[67])
-<imagens/Figura_RQ3.png, id=2121, 1160.83687pt x 351.56343pt>
+[72])
+<imagens/Figura_RQ3.png, id=2182, 1160.83687pt x 351.56343pt>
 File: imagens/Figura_RQ3.png Graphic file (type png)
 <use imagens/Figura_RQ3.png>
-Package pdftex.def Info: imagens/Figura_RQ3.png  used on input line 123.
+Package pdftex.def Info: imagens/Figura_RQ3.png  used on input line 129.
 (pdftex.def)             Requested size: 455.24411pt x 137.87093pt.
 
 
@@ -2940,7 +2989,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[68 <./imagens/Figura_RQ3.png>]
+[73 <./imagens/Figura_RQ3.png>]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -2949,7 +2998,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[69] (tabelas/tabela10.tex
+[74] (tabelas/tabela10.tex
 Overfull \hbox (9.14717pt too wide) in alignment at lines 1--4
  [] [] [] 
  []
@@ -3083,52 +3132,16 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[70]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[71])
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[72]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[73]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[74]
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
 [75]
 
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[76])
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -3136,16 +3149,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[76]
+[77]
+Overfull \hbox (4.12375pt too wide) in paragraph at lines 178--179
+\T1/ptm/m/n/12 pes-soas ido-sas apre-sen-tam me-di-das de de-sem-pe-nho e sa-tis-fa-ção ([]Kur-ni-awan and Zaphi-ris[] [[]2006[]],
+ []
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[77]) (capitulos/5 - conclusao.tex
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3155,8 +3164,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [78]
-Cap\'{\i }tulo 5.
-
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3165,9 +3172,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[79
-
-]
+[79]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3194,7 +3199,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[82])
+[82]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3203,7 +3208,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[83]
+[83]) (capitulos/5 - conclusao.tex
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3212,7 +3217,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[84] (main.bbl
+[84]
+Cap\'{\i }tulo 5.
+
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3250,7 +3257,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[88]
+[88])
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3268,7 +3275,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[90]
+[90] (main.bbl
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3277,7 +3284,9 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[91]
+[91
+
+]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3304,7 +3313,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[94])
+[94]
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3313,7 +3322,61 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[95] (tabelas/tabelaapendice.tex
+[95]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[96]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[97]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[98]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[99]
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[100])
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[101] (tabelas/tabelaapendice.tex
 Underfull \hbox (badness 10000) in paragraph at lines 24--24
 []|[]\T1/ptm/m/n/8 Barron and Fin-kels-tein[]
  []
@@ -3400,7 +3463,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[96
+[102
 
 ]
 
@@ -3410,7 +3473,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[97])
+[103])
 
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -3419,8 +3482,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[98]
-runsystem(latexminted cleantemp  --timestamp 20261124113316 FAD58DE7366495DB4650CFEFAC2FCD61)...disabled (restricted).
+[104]
+runsystem(latexminted cleantemp  --timestamp 20261215003644 FAD58DE7366495DB4650CFEFAC2FCD61)...disabled (restricted).
 
  (main.aux)
  ***********
@@ -3428,20 +3491,20 @@ LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2025-10-09>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 5181BDA6C2045DE32B4AE26A66E8B1EE;13901.
+(rerunfilecheck)             Checksum: 7090194CBCA8012A1CA4B8313EDB5955;13954.
  ) 
 Here is how much of TeX's memory you used:
- 47433 strings out of 468080
- 991848 string characters out of 5441614
- 1855810 words of memory out of 5000000
- 75050 multiletter control sequences out of 15000+600000
- 674579 words of font info for 98 fonts, out of 8000000 for 9000
+ 47465 strings out of 468080
+ 992517 string characters out of 5441614
+ 1856145 words of memory out of 5000000
+ 75067 multiletter control sequences out of 15000+600000
+ 674898 words of font info for 99 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 93i,12n,95p,1656b,818s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<D:/MiKTeX D/fonts/type1/public/amsfonts/cm/cmmi10.pfb><D:/MiKTeX D/fonts/type1/public/amsfonts/cm/cmsy10.pfb><D:/MiKTeX D/fonts/type1/urw/times/utmb8a.pfb><D:/MiKTeX D/fonts/type1/urw/times/utmr8a.pfb><D:/MiKTeX D/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (110 pages, 3839216 bytes).
+ 93i,12n,95p,1828b,818s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Nico\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk><D:/MiKTeX D/fonts/type1/public/amsfonts/cm/cmmi10.pfb><D:/MiKTeX D/fonts/type1/public/amsfonts/cm/cmsy10.pfb><D:/MiKTeX D/fonts/type1/urw/times/utmb8a.pfb><D:/MiKTeX D/fonts/type1/urw/times/utmr8a.pfb><D:/MiKTeX D/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (116 pages, 4077480 bytes).
 PDF statistics:
- 2836 PDF objects out of 2984 (max. 8388607)
- 267 named destinations out of 1000 (max. 500000)
+ 2956 PDF objects out of 2984 (max. 8388607)
+ 278 named destinations out of 1000 (max. 500000)
  524 words of extra memory for PDF output out of 10000 (max. 10000000)
 

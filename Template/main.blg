@@ -5,44 +5,44 @@ Reallocating 'name_of_file' (item size: 1) to 11 items.
 Reallocating 'name_of_file' (item size: 1) to 9 items.
 The style file: plainnat.bst
 Database file #1: references.bib
-You've used 80 entries,
+You've used 84 entries,
             2773 wiz_defined-function locations,
-            1108 strings with 25668 characters,
-and the built_in function-call counts, 45972 in all, are:
-= -- 4448
-> -- 2504
-< -- 86
-+ -- 840
-- -- 759
-* -- 3695
-:= -- 6739
-add.period$ -- 364
-call.type$ -- 80
-change.case$ -- 489
-chr.to.int$ -- 79
-cite$ -- 160
-duplicate$ -- 2110
-empty$ -- 3677
-format.name$ -- 901
-if$ -- 10061
+            1127 strings with 26392 characters,
+and the built_in function-call counts, 47200 in all, are:
+= -- 4570
+> -- 2555
+< -- 91
++ -- 859
+- -- 774
+* -- 3772
+:= -- 6945
+add.period$ -- 378
+call.type$ -- 84
+change.case$ -- 505
+chr.to.int$ -- 83
+cite$ -- 168
+duplicate$ -- 2177
+empty$ -- 3775
+format.name$ -- 922
+if$ -- 10310
 int.to.chr$ -- 2
 int.to.str$ -- 1
 missing$ -- 81
-newline$ -- 485
-num.names$ -- 320
-pop$ -- 948
+newline$ -- 507
+num.names$ -- 336
+pop$ -- 973
 preamble$ -- 1
-purify$ -- 410
+purify$ -- 423
 quote$ -- 0
-skip$ -- 1683
+skip$ -- 1730
 stack$ -- 0
-substring$ -- 1993
-swap$ -- 462
-text.length$ -- 50
+substring$ -- 2001
+swap$ -- 469
+text.length$ -- 51
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 875
+type$ -- 919
 warning$ -- 0
-while$ -- 422
+while$ -- 434
 width$ -- 0
-write$ -- 1247
+write$ -- 1304
