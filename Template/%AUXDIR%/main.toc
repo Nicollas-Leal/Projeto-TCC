@@ -10,7 +10,7 @@
 \contentsline {section}{\numberline {2.1}Alfabetização digital e inclusão tecnológica}{5}{section.2.1}%
 \contentsline {section}{\numberline {2.2}Interação Humano-Computador, usabilidade e acessibilidade}{6}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Métricas e métodos de avaliação de usabilidade e acessibilidade}{6}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Diretrizes e princípios de design para usuários com baixa alfabetização informática}{7}{section.2.4}%
+\contentsline {section}{\numberline {2.4}Diretrizes e princípios de design para usuários com baixa proficiência digital}{7}{section.2.4}%
 \contentsline {section}{\numberline {2.5}Componentes e padrões de interface aplicáveis}{8}{section.2.5}%
 \contentsline {section}{\numberline {2.6}Abordagens metodológicas para concepção e avaliação}{8}{section.2.6}%
 \contentsline {section}{\numberline {2.7}Lacunas identificadas e contribuição esperada}{8}{section.2.7}%

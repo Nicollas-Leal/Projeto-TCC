@@ -197,8 +197,7 @@
 		\begin{minipage}{0.5\textwidth}
 			\normalsize
 			\raggedleft
-			Projeto final apresentado em cumprimento às normas do Departamento de Educação Superior do Universidade Federal de Ciência e Inovação UFCI/RJ, CEFET/RJ, como parte dos requisitos para obtenção do título de Bacharel em Sistemas de Informação.
-		\end{minipage}\\[6em]
+Trabalho de Conclusão de Curso apresentado em cumprimento às normas do Departamento de Educação Superior da Universidade Federal de Ciência e Inovação (UFCI/RJ), como parte dos requisitos para obtenção do título de Bacharel em Sistemas de Informação.		\end{minipage}\\[6em]
 	\end{flushright}
 
 	\begin{flushright}
@@ -278,7 +277,7 @@
 \\[3em]
 
 \normalsize\noindent
-\textbf{Palavras-chaves}: #2
+\textbf{Palavras-chave}: #2
 
 \pagebreak
 }
